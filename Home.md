@@ -44,7 +44,7 @@ Welcome to the Homely Recipes Wiki!
 
 - Access the CMS admin interface by adding `/admin` to the end of your URL. For example, `https://homelyrecipes.netlify.app/admin`
 
-### Security
+#### Security
 
 * GitHub's CodeQL
 * GitGuardian
